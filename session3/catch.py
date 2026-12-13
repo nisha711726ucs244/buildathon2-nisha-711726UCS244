@@ -27,7 +27,7 @@ while running:
         paddle.x += 8
     paddle.clamp_ip(screen.get_rect())
     ball.y += ball_speed
-    if paddle.colliderect(ball    ):
+    if paddle.colliderect(ball):
         score += 1
         ball.topleft = (random.randint(0, WIDTH - 30), 0)
     if ball.top > HEIGHT:
